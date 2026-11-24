@@ -2,6 +2,8 @@
 
 The Student Portfolio Microservice aims to provide a platform where I can showcase projects, skills, and academic achievements. It's built with scalability and modularity in mind, allowing for independent development and deployment of the frontend and backend components.
 
+**Author**: Patrick Arevalo
+
 ## Architecture
 
 **The application follows a simple microservice pattern:**
